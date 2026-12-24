@@ -18,6 +18,7 @@
 | [Lasagnes La Bolognaise](recipes/lasagnes-la-bolognaise.md) | `recipes/lasagnes-la-bolognaise.md` |
 | [Marie S Pancakes](recipes/marie-s-pancakes.md) | `recipes/marie-s-pancakes.md` |
 | [Marie S Tomato Sauce](recipes/marie-s-tomato-sauce.md) | `recipes/marie-s-tomato-sauce.md` |
+| [Negroni](recipes/negroni.md) | `recipes/negroni.md` |
 | [Norvegian Waffle](recipes/norvegian-waffle.md) | `recipes/norvegian-waffle.md` |
 | [Pad Thai](recipes/pad-thai.md) | `recipes/pad-thai.md` |
 | [Porc Au Caramel](recipes/porc-au-caramel.md) | `recipes/porc-au-caramel.md` |
