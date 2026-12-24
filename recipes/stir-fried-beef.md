@@ -1,5 +1,6 @@
 # Stir-Fried Beef with Leeks and Onions
 **Tags:** Dinner
+**PrepTime:** 20min
 
 <img alt="Stir-Fried Beef with Leeks and Onions" src="https://www.seriouseats.com/thmb/EhLRWb9QV9oMJIKQpwl8nkI_PIA=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/easy-stir-fried-beef-leeks-onions-recipe-hero-crop-04withrice-ed2dc173d6c044b3bbaa38b829fcf489.JPG" />
 

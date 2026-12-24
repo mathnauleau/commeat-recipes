@@ -2,6 +2,7 @@
 # Marie's Tomato Sauce
 
 **Tags:** Sauce
+**PrepTime:** 15min
 
 | prep_time | cook_time | servings |
 | --- | --- | --- |

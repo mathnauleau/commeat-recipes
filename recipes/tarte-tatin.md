@@ -1,5 +1,6 @@
 # Tarte Tatin
 **Tags:** Dessert
+**PrepTime:** 30min
 
 <img alt="Tarte Tatin" src="https://sf1.aufeminin.com/wp-content/uploads/aufeminin/2026/10/le-chef-philippe-etchebest-partage-sa-recette-de-tarte-tatin-toute-ma-famille-me-la-reclame-moment-1200x660.jpeg" />
 

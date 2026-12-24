@@ -1,5 +1,6 @@
 # Cake tendre chocolat-banane
 **Tags:** Dessert
+**PrepTime:** 20min
 
 <img alt="Cake tendre chocolat-banane" src="https://cdn.aistoucuisine.com/assets/74afe3e1-aa2d-43b7-991c-b3ebfa71e7f8/banana-bread.webp?format=webp&quality=75&width=1536" />
 

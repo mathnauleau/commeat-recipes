@@ -1,5 +1,6 @@
 # Tiramisu
 **Tags:** Dessert
+**PrepTime:** 15min
 
 <img alt="Tiramisu" src="https://www.unjourunerecette.fr/images/recettes-wm/tiramisu-cyril-lignac-1783086331.webp" />
 

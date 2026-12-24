@@ -1,5 +1,6 @@
 # Risotto aux champignons
 **Tags:** Dinner
+**PrepTime:** 15min
 
 <img alt="Risotto aux champignons" src="https://images.ricardocuisine.com/services/recipes/portrait-risotto-mush-1595533224.jpg" />
 

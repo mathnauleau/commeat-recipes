@@ -1,5 +1,6 @@
 # Porc au Caramel
 **Tags:** Dinner
+**PrepTime:** 15min
 
 <img alt="Porc au Caramel" src="https://lustensile.fr/wp-content/uploads/2026/01/recette_saut_de_porc.jpg" />
 

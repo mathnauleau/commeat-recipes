@@ -1,5 +1,6 @@
 # Hungarian Goulash (Gulyás)
 **Tags:** Dinner
+**PrepTime:** 20min
 
 <img alt="Authentic Hungarian Goulash" src="https://www.daringgourmet.com/wp-content/uploads/2022/01/Hungarian-Goulash-17.jpg" />
 

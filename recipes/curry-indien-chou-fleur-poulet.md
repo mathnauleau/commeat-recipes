@@ -1,5 +1,6 @@
 # Curry indien de chou-fleur au poulet
 **Tags:** Dinner
+**PrepTime:** 15min
 
 <img alt="Curry indien de chou-fleur au poulet" src="https://brendakookt.nl/app/uploads/2022/11/Curry-van-bloemkool-en-kip-4.jpg" />
 

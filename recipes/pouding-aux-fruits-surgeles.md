@@ -1,5 +1,6 @@
 # Pouding aux fruits surgelés
 **Tags:** Dessert
+**PrepTime:** 15min
 
 <img alt="Pouding aux fruits surgelés" src="https://images.ricardocuisine.com/services/recipes/15810969054cb992f0337b.jpg" />
 

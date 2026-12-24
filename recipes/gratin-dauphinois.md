@@ -1,5 +1,6 @@
 # Gratin dauphinois
 **Tags:** Side
+**PrepTime:** 10min
 
 <img alt="Gratin dauphinois" src="https://recettesdejulie.fr/wp-content/uploads/2024/10/gratin-dauphinois7-web.webp" />
 

@@ -1,5 +1,6 @@
 # Pad Thaï au poulet
 **Tags:** Dinner
+**PrepTime:** 25min
 
 <img alt="Pad Thaï au poulet" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTCy45jwkvVp9Jy6tIcwA0Cch3N2lEPdqzBwuOWDVsCMGVzeE14cpiNfLpLjDqh4NA74eXcicOp7WbItZbVeIM0M49qZ62rASGhg_THW8&s=10" />
 

@@ -1,5 +1,6 @@
 # Gâteau nantais
 **Tags:** Dessert
+**PrepTime:** 20min
 
 <img alt="Gâteau nantais" src="https://www.levoyageanantes.fr/wp-content/uploads/2022/03/Gateau-nantais_header.jpg" />
 

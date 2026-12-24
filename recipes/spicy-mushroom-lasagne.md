@@ -1,5 +1,6 @@
 # Spicy Mushroom Lasagne
 **Tags:** Dinner, Vegetarian, Pasta
+**PrepTime:** 45min
 
 <img alt="Spicy Mushroom Lasagne" src="https://ottolenghi.co.uk/cdn/shop/files/Spicy_mushroom_lasagne.jpg?v=1716188132&width=1000" />
 

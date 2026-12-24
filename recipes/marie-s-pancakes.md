@@ -1,6 +1,7 @@
 # Marie's Pancakes
 
 **Tags:** Breakfast
+**PrepTime:** 10min
 
 <img width="1664" height="832" alt="image" src="https://eggs.ca/wp-content/uploads/2024/06/fluffy-pancakes-1664x832-1.jpg" />
 

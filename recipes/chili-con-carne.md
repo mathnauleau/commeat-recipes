@@ -1,5 +1,6 @@
 # Chili con carne
 **Tags:** Dinner
+**PrepTime:** 10min
 
 <img alt="Chili con carne" src="https://www.leukerecepten.nl/app/uploads/2022/03/chili-con-carne_.jpg" />
 

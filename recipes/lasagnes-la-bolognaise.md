@@ -1,5 +1,6 @@
 # Lasagnes à la bolognaise
 **Tags:** Dinner
+**PrepTime:** 30min
 
 <img width="1600" height="1067" alt="image" src="https://github.com/user-attachments/assets/42a65a69-f317-4118-964b-0c51c68cf99b" />
 

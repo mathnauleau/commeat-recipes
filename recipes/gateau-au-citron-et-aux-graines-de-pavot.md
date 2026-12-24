@@ -1,6 +1,7 @@
 # Gâteau au citron et aux graines de pavot
 
-**Tags:** Gâteau
+**Tags:** Dessert
+**PrepTime:** 25min
 
 <img alt="Cake au citron et aux graines de pavot" src="https://images.ricardocuisine.com/services/recipes/992x1340_pavot-portrait.jpg" />
 

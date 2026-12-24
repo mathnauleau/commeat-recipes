@@ -1,6 +1,7 @@
 # Norwegian Waffles
 
 **Tags:** Breakfast
+**PrepTime:** 15min
 
 <img alt="Norwegian Waffles" src="https://thestayathomechef.com/wp-content/uploads/2017/05/Easy-Norwegian-Waffles-1200x720.jpg" />
 
