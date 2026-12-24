@@ -4,23 +4,31 @@
 
 | Recipe | File |
 | --- | --- |
+| [Cake Tendre Chocolat Banane](recipes/cake-tendre-chocolat-banane.md) | `recipes/cake-tendre-chocolat-banane.md` |
 | [Casserole Mexicaine Burrito](recipes/casserole-mexicaine-burrito.md) | `recipes/casserole-mexicaine-burrito.md` |
+| [Chili Con Carne](recipes/chili-con-carne.md) | `recipes/chili-con-carne.md` |
 | [Classic Scones](recipes/classic-scones.md) | `recipes/classic-scones.md` |
 | [Confit Garlic Hummus Grilled Mushrooms](recipes/confit-garlic-hummus-grilled-mushrooms.md) | `recipes/confit-garlic-hummus-grilled-mushrooms.md` |
+| [Curry Indien Chou Fleur Poulet](recipes/curry-indien-chou-fleur-poulet.md) | `recipes/curry-indien-chou-fleur-poulet.md` |
 | [Galette](recipes/galette.md) | `recipes/galette.md` |
 | [Gateau Au Citron Et Aux Graines De Pavot](recipes/gateau-au-citron-et-aux-graines-de-pavot.md) | `recipes/gateau-au-citron-et-aux-graines-de-pavot.md` |
 | [Gateau Nantais](recipes/gateau-nantais.md) | `recipes/gateau-nantais.md` |
+| [Gratin Dauphinois](recipes/gratin-dauphinois.md) | `recipes/gratin-dauphinois.md` |
 | [Hungarian Goulash](recipes/hungarian-goulash.md) | `recipes/hungarian-goulash.md` |
 | [Lasagnes La Bolognaise](recipes/lasagnes-la-bolognaise.md) | `recipes/lasagnes-la-bolognaise.md` |
 | [Marie S Pancakes](recipes/marie-s-pancakes.md) | `recipes/marie-s-pancakes.md` |
 | [Marie S Tomato Sauce](recipes/marie-s-tomato-sauce.md) | `recipes/marie-s-tomato-sauce.md` |
 | [Norvegian Waffle](recipes/norvegian-waffle.md) | `recipes/norvegian-waffle.md` |
+| [Pad Thai](recipes/pad-thai.md) | `recipes/pad-thai.md` |
 | [Porc Au Caramel](recipes/porc-au-caramel.md) | `recipes/porc-au-caramel.md` |
 | [Pouding Aux Fruits Surgeles](recipes/pouding-aux-fruits-surgeles.md) | `recipes/pouding-aux-fruits-surgeles.md` |
 | [Risotto Aux Champignons](recipes/risotto-aux-champignons.md) | `recipes/risotto-aux-champignons.md` |
 | [Spicy Mushroom Lasagne](recipes/spicy-mushroom-lasagne.md) | `recipes/spicy-mushroom-lasagne.md` |
 | [Spicy Tuna Onigiri](recipes/spicy-tuna-onigiri.md) | `recipes/spicy-tuna-onigiri.md` |
+| [Stir Fried Beef](recipes/stir-fried-beef.md) | `recipes/stir-fried-beef.md` |
+| [Tabular Recipe Notation](recipes/tabular-recipe-notation.md) | `recipes/tabular-recipe-notation.md` |
 | [Tarte Tatin](recipes/tarte-tatin.md) | `recipes/tarte-tatin.md` |
+| [Tiramisu](recipes/tiramisu.md) | `recipes/tiramisu.md` |
 | [Tomato Garlic Orzo](recipes/tomato-garlic-orzo.md) | `recipes/tomato-garlic-orzo.md` |
 | [Wok De Poulet Aux Nouilles Et L Gumes](recipes/wok-de-poulet-aux-nouilles-et-l-gumes.md) | `recipes/wok-de-poulet-aux-nouilles-et-l-gumes.md` |
 
