@@ -34,14 +34,15 @@
 
 ## Notes
 
-Norwegian waffles are traditionally served as a snack rather than a breakfast food. They are thinner and crisper than Belgian waffles and are almost always made in a heart-shaped waffle iron. The shape is considered an important part of the experience.
-Popular Norwegian toppings include:
-* Strawberry jam and sour cream
-* Butter and sugar
-* Butter and brown cheese (brunost)
+Stir often once the water is in: orzo sticks to the bottom of the pan easily. If the liquid is absorbed before the orzo is tender, add a splash of hot water and keep cooking.
 
-Maple syrup is also a surprisingly good accompaniment, though less traditional.
-For the best texture, allow the batter to rest before cooking and avoid stacking freshly cooked waffles directly on top of one another, as steam can soften their crisp exterior.
+Watch the garlic closely. With 10 cloves in the pan, it turns bitter quickly if it browns too much.
+
+Coconut milk gives a slightly sweeter sauce, while heavy cream is more neutral. Add either one over low heat so the sauce stays smooth.
+
+Parmigiano Reggiano is already salty, so taste before adding salt.
+
+The orzo keeps absorbing liquid as it sits. Serve it right away, and loosen leftovers with a little water or cream when reheating.
 
 [provecho.co](https://www.provecho.co/platform/recipe/NvFcigpbO6xndRCbAwSU)
 
